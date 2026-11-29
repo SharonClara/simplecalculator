@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ex04 Simple Calculator - React Project
 ## Date:29/11/2026
 ## Name : SHARON CLARA A
@@ -228,3 +229,6 @@ body {
 
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
+=======
+# simplecalculator
+>>>>>>> 8908cc0a1af51c752febdaa02e65a25b4adfade8
